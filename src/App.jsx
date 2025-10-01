@@ -1,9 +1,11 @@
 
+import Header from '../react-task/src/component/Header';
+
 function App() {
   
   return (
     <>
-     <h3>hello react</h3>
+     <Header title="Support Center & Knowledge Base" />
     </>
   )
 }
